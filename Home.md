@@ -1,1 +1,1 @@
-Welcome to the spring-project wiki!
+Dev-On-Play 에서 진행하는 Spring 프로젝트에 대한 문서들을 제공합니다.
