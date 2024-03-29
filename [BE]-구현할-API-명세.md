@@ -1,5 +1,9 @@
 ~~~ json
-{key : [value1, value2]}
+{
+    "sourceId" : 2,
+    "destinationId" : 9,
+    "age" : 10
+}
 ~~~
 
 - 메인 페이지
