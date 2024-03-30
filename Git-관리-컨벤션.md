@@ -19,7 +19,7 @@
 - 커밋 메세지는 Angular JS 컨벤션을 따른다.
 - [Angular JS Commit Convention](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 
-
+<br><br>
 
 # 기타 브랜치 관리 전략
 - 티켓 단위로 이슈를 생성하고 해당 이슈에 대한 feature 브랜치를 생성한 뒤 로컬에서 checkout 하여 작업을 진행한다.
