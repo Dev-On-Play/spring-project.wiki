@@ -34,7 +34,7 @@
 
 <br><br>
 
-# Member
+# Member - 김주아
 
 | 기능 | URL | METHOD |
 | --- | --- | --- |
@@ -46,7 +46,7 @@
 - 신규 사용자는 최초 로그인 과정에서 생성된다.
 
 
-# Mogako
+# Mogako - 문제웅
 
 | 기능 | URL | METHOD |
 | --- | --- | --- |
@@ -57,7 +57,7 @@
 
 - 쿼리 파라미터로 API 구분이 가능한가? (나와 관련있는 모각코 일정 조회, /api/mogakos?memberId=1)
 
-# Category
+# Category - 박은지
 
 | 기능 | URL | METHOD |
 | --- | --- | --- |
@@ -67,7 +67,7 @@
 - 해시태그는 사용자 임의로 여러 개 추가 가능
 - 모각코에 대한 카테고리 필터링 검색은 /api/mogakos API 에서 쿼리 파라미터로 필터링
 
-# Contents (Comment, SavedFile)
+# Contents (Comment, SavedFile) - 조수빈
 
 | 기능 | URL | METHOD |
 | --- | --- | --- |
