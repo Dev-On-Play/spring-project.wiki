@@ -30,4 +30,65 @@
 - 로그인 페이지
     - 로그인 처리
 
+---
+
+<br><br>
+
+# Member
+
+| 기능 | URL | METHOD |
+| --- | --- | --- |
+| 사용자 정보 조회 | /api/member | GET |
+| 사용자 정보 수정 | /api/member | PUT |
+| 나와 관련있는 모각코 일정 조회 | /api/member/mogakos | GET |
+
+- PUT, PATCH : 초기에는 Restful하게 PUT 메서드로 수정 API를 설계하고 이후 필요 시 PATCH 메서드로 수정 API 추가
+- 신규 사용자는 최초 로그인 과정에서 생성된다.
+
+
+# Mogako
+
+| 기능 | URL | METHOD |
+| --- | --- | --- |
+| 모각코 일정 전체 조회 | /api/mogakos | GET |
+| 단일 모각코 정보 상세 조회 | /api/mogakos/{mogako_id} | GET |
+| 단일 모각코 정보 수정 | /api/mogakos/{mogako_id} | PUT |
+| 신규 모각코 생성 | /api/mogakos/create | POST |
+
+- 쿼리 파라미터로 API 구분이 가능한가? (나와 관련있는 모각코 일정 조회, /api/mogakos?memberId=1)
+
+# Category
+
+| 기능 | URL | METHOD |
+| --- | --- | --- |
+| 카테고리 전체 조회 | /api/categories | GET |
+- 카테고리, 해시태그 분리
+- 카테고리는 모각코 별 1개 설정 가능
+- 해시태그는 사용자 임의로 여러 개 추가 가능
+- 모각코에 대한 카테고리 필터링 검색은 /api/mogakos API 에서 쿼리 파라미터로 필터링
+
+# Contents (Comment, SavedFile)
+
+| 기능 | URL | METHOD |
+| --- | --- | --- |
+| 신규 댓글 생성 | /api/mogakos/{mogako_id}/comments/create | POST |
+| 댓글 조회 | /api/mogakos/{mogako_id}/comments | GET |
+| 파일 업로드 | /api/mogakos/{mogako_id}/files/upload | POST |
+| 파일 정보 조회 | /api/mogakos/{mogako_id}/files | GET |
+
+# Participant
+
+| 기능 | URL | METHOD |
+| --- | --- | --- |
+|  |  |  |
+|  |  |  |
+
+
+<br><br>
+
+스웨거 ⇒ controller단 정의
+
+각자 맡은 부분에 대한 Controller와 Dto를 통해 API 명세
+
+
 
