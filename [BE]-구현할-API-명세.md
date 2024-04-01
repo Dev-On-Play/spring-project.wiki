@@ -45,6 +45,18 @@
 - PUT, PATCH : 초기에는 Restful하게 PUT 메서드로 수정 API를 설계하고 이후 필요 시 PATCH 메서드로 수정 API 추가
 - 신규 사용자는 최초 로그인 과정에서 생성된다.
 
+<br><br>
+
+### 자신의 정보를 조회하는 URL을 좀 더 개선해본 API
+
+| 기능 | URL | METHOD |
+| --- | --- | --- |
+| 다른 사용자 정보 조회 | /api/members/{member_id} | GET |
+| 나의 사용자 정보 조회 | /api/me | GET |
+| 나의 사용자 정보 수정 | /api/me | PUT |
+| 나와 관련있는 모각코 일정 조회 | /api/me/mogakos | GET |
+
+<br><br>
 
 # Mogako - 문제웅
 
