@@ -34,30 +34,20 @@
 
 <br><br>
 
-# Member - 김주아
-
-| 기능 | URL | METHOD |
-| --- | --- | --- |
-| 사용자 정보 조회 | /api/member | GET |
-| 사용자 정보 수정 | /api/member | PUT |
-| 나와 관련있는 모각코 일정 조회 | /api/member/mogakos | GET |
-
-- PUT, PATCH : 초기에는 자원단위에 대한 PUT 메서드로 수정 API를 설계하고 이후 필요 시 PATCH 메서드로 수정 API 추가
-- 신규 사용자는 최초 로그인 과정에서 생성된다.
-
-<br><br>
-
-### 자신의 정보를 조회하는 URL을 좀 더 개선해본 API
-
-- 나의 사용자 정보와 다른 사용자의 정보를 조회하는 경우가 다른 URL로 요청되어야 할 경우가 있을 수 있다.
-- 나와 관련된 정보 리소스에 대한 경우 최상위 리소스 계층으로 `me`를 사용한다.
+# Member - 문제웅
 
 | 기능 | URL | METHOD |
 | --- | --- | --- |
 | 다른 사용자 정보 조회 | /api/members/{member_id} | GET |
-| 나의 사용자 정보 조회 | /api/me | GET |
-| 나의 사용자 정보 수정 | /api/me | PUT |
-| 나와 관련있는 모각코 일정 조회 | /api/me/mogakos | GET |
+| 나의 사용자 정보 조회 | /api/members/me | GET |
+| 나의 사용자 정보 수정 | /api/members/me | PUT |
+
+
+- 나의 사용자 정보와 다른 사용자의 정보를 조회하는 경우가 다른 URL로 요청되어야 할 경우가 있을 수 있다. (보안에 민감한 정보 조회 관련 문제)
+  - 나와 관련된 정보 리소스에 대한 경우 리소스 계층으로 `me`를 사용한다.
+- PUT, PATCH : 초기에는 자원단위에 대한 PUT 메서드로 수정 API를 설계하고 이후 필요 시 PATCH 메서드로 수정 API 추가
+- 신규 사용자는 최초 로그인 과정에서 생성된다.
+
 
 <br><br>
 
@@ -66,6 +56,7 @@
 | 기능 | URL | METHOD |
 | --- | --- | --- |
 | 모각코 일정 전체 조회 | /api/mogakos | GET |
+| 특정 멤버와 관련있는 모각코 일정 조회 | /api/mogakos?memberid=100 | GET |
 | 단일 모각코 정보 상세 조회 | /api/mogakos/{mogako_id} | GET |
 | 단일 모각코 정보 수정 | /api/mogakos/{mogako_id} | PUT |
 | 신규 모각코 생성 | /api/mogakos/create | POST |
