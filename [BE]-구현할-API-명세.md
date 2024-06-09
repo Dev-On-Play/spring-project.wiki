@@ -63,7 +63,7 @@
 
 - 쿼리 파라미터로 API 구분이 가능한가? (나와 관련있는 모각코 일정 조회, /api/mogakos?memberId=1)
 
-# Category - 박은지
+# Category - 문제웅
 
 | 기능 | URL | METHOD |
 | --- | --- | --- |
